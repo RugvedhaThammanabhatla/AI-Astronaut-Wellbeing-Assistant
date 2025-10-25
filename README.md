@@ -52,7 +52,7 @@ It enhances *mental resilience, health safety, and mission efficiency*.
 ---
 
 ## 👩‍🚀 Team
-*Project Lead:* Rugvedha Thammiraju  
+*Project Lead:* Rugvedha Thammanabhatla
 *Institution:* MRCE, Maisammaguda  
 *Prototype Built In:* Replit  
 *Repository:* [GitHub link will appear here after upload]
